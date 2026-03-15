@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fire TV Cast Controller</title>
+    <link rel="stylesheet" href="caster.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="card">
+        <h1>Fire TV Cast Controller</h1>
+        <p id="meta"></p>
+        <p id="status">Ready</p>
+        <div class="actions">
+          <button id="startBtn" type="button" class="primary">Start Streaming</button>
+          <button id="stopBtn" type="button">Stop</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Local Preview</h2>
+        <video id="localPreview" autoplay muted playsinline></video>
+      </section>
+    </main>
+    <script src="caster.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fire TV Tab Caster</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1>Fire TV Tab Caster</h1>
+
+      <label for="wsUrl">Signaling WebSocket URL</label>
+      <input id="wsUrl" type="text" spellcheck="false" />
+
+      <label for="roomId">Room ID</label>
+      <div class="row">
+        <input id="roomId" type="text" spellcheck="false" />
+        <button id="regenRoomBtn" type="button">New</button>
+      </div>
+
+      <label for="receiverUrl">Receiver URL (open this on Fire TV)</label>
+      <textarea id="receiverUrl" rows="2" readonly></textarea>
+
+      <div class="actions">
+        <button id="copyReceiverBtn" type="button">Copy Receiver URL</button>
+        <button id="startBtn" type="button" class="primary">Start Cast Session</button>
+      </div>
+
+      <p id="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

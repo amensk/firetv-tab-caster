@@ -1,0 +1,14 @@
+{
+  "name": "firetv-tab-caster-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Signaling server and receiver page for Fire TV tab casting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}

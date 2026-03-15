@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fire TV Tab Receiver</title>
+    <link rel="stylesheet" href="/receiver.css" />
+  </head>
+  <body>
+    <main class="app">
+      <video id="remoteVideo" autoplay playsinline></video>
+      <div class="overlay">
+        <div class="panel">
+          <h1>Fire TV Receiver</h1>
+          <p id="roomLabel"></p>
+          <p id="status">Connecting…</p>
+          <button id="fullscreenBtn" type="button">Full Screen</button>
+        </div>
+      </div>
+    </main>
+    <script src="/receiver.js"></script>
+  </body>
+</html>

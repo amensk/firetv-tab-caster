@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Fire TV Tab Caster",
+  "version": "1.0.0",
+  "description": "Mirror your current Chrome tab to Fire TV through a local WebRTC receiver page.",
+  "permissions": ["tabCapture", "storage", "tabs"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "Fire TV Tab Caster",
+    "default_popup": "popup.html"
+  }
+}
